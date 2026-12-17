@@ -1,0 +1,8 @@
+[
+  {
+    "title": "Сборщик Advent Calendar",
+    "description": "Собирает и проверяет файлы адвент-календаря.",
+    "path": "tools/advent-maker/",
+    "video": ""
+  }
+]

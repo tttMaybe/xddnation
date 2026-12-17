@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Рабочая полка</title>
+  <script src="assets/theme.js"></script>
+  <link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+  <header class="app-header">
+    <h1 class="app-title"><a href="./">Рабочая полка</a></h1>
+
+    <div class="theme">
+      <button class="btn btn--icon" id="theme-btn" type="button"
+              aria-haspopup="menu" aria-expanded="false" aria-controls="theme-menu"
+              aria-label="Тема" title="Тема"></button>
+      <div class="popover" id="theme-menu" hidden>
+        <div class="theme-menu" role="menu" aria-label="Тема">
+          <button class="theme-option" type="button" role="menuitemradio" data-theme-value="light"
+                  aria-checked="false" aria-label="Светлая" title="Светлая"></button>
+          <button class="theme-option" type="button" role="menuitemradio" data-theme-value="dark"
+                  aria-checked="false" aria-label="Тёмная" title="Тёмная"></button>
+          <button class="theme-option" type="button" role="menuitemradio" data-theme-value="contrast"
+                  aria-checked="false" aria-label="Контрастная" title="Контрастная"></button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <nav class="tabs" role="tablist" aria-label="Разделы">
+    <button class="tab" type="button" role="tab" id="tab-tools" aria-controls="panel-tools" aria-selected="true">
+      Инструменты <span class="tab-count" id="count-tools"></span>
+    </button>
+    <button class="tab" type="button" role="tab" id="tab-scripts" aria-controls="panel-scripts" aria-selected="false" tabindex="-1">
+      Скрипты <span class="tab-count" id="count-scripts"></span>
+    </button>
+  </nav>
+
+  <main class="workspace">
+    <section id="panel-tools" role="tabpanel" aria-labelledby="tab-tools"></section>
+    <section id="panel-scripts" role="tabpanel" aria-labelledby="tab-scripts" hidden></section>
+  </main>
+
+  <script src="assets/app.js"></script>
+</body>
+</html>
